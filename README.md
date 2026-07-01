@@ -43,7 +43,7 @@ The pipeline is governed by configurable parameters within the notebook:
 
 ## 📁 Repository Structure
 
-* `Project_Python_for_Data_Science.ipynb` — The primary Jupyter Notebook containing the mathematical equations, core simulation function (`simulation`), experimental loops, output logs, and interactive visualization charts.
+* `random_walks_in_R2.ipynb` — The primary Jupyter Notebook containing the mathematical equations, core simulation function (`simulation`), experimental loops, output logs, and interactive visualization charts.
 
 ---
 
